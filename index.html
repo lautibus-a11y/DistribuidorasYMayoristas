@@ -984,7 +984,7 @@
       overflow: hidden;
       background: #ffffff;
       border-bottom: 1px solid var(--color-border);
-      padding: 0.85rem;
+      padding: 2.35rem 0.85rem 0.85rem;
       cursor: pointer;
     }
 
@@ -992,6 +992,8 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
+      position: relative;
+      z-index: 1;
       transition: transform 0.55s var(--ease-out);
     }
 
@@ -1001,27 +1003,31 @@
 
     .product-badges {
       position: absolute;
-      top: 0.75rem;
-      left: 0.75rem;
-      right: 0.75rem;
+      top: 0.6rem;
+      left: 0.65rem;
+      right: 0.65rem;
+      z-index: 3;
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 0.5rem;
+      align-items: center;
+      flex-wrap: nowrap;
+      gap: 0.4rem;
       pointer-events: none;
     }
 
     .product-badge {
-      padding: 0.28rem 0.65rem;
+      padding: 0.24rem 0.55rem;
       border-radius: var(--radius-xs);
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(8px);
-      font-size: 0.7rem;
+      font-size: 0.67rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       color: var(--color-bordeaux-dark);
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .product-badge--offer {
@@ -1036,13 +1042,15 @@
 
     .product-save-chip {
       margin-left: auto;
-      padding: 0.26rem 0.55rem;
+      padding: 0.24rem 0.52rem;
       border-radius: var(--radius-xs);
       background: var(--color-success-soft);
       color: var(--color-success);
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-weight: 700;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .product-body {
@@ -1099,13 +1107,16 @@
     }
 
     .mode-btn {
-      padding: 0.42rem 0.5rem;
+      padding: 0.44rem 0.35rem;
       border-radius: 7px;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 600;
+      line-height: 1.2;
       color: var(--color-text-muted);
       transition: all 0.2s ease;
       text-align: center;
+      white-space: nowrap;
+      min-width: 0;
     }
 
     .mode-btn.active {
@@ -1416,7 +1427,7 @@
       aspect-ratio: 4 / 3;
       background: #ffffff;
       border-bottom: 1px solid var(--color-border);
-      padding: 0.9rem;
+      padding: 2.35rem 0.9rem 0.85rem;
       overflow: hidden;
     }
 
@@ -1424,6 +1435,8 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
+      position: relative;
+      z-index: 1;
       transition: transform 0.6s var(--ease-out);
     }
 
@@ -2471,7 +2484,7 @@
       overflow: hidden;
       background: #ffffff;
       border: 1px solid var(--color-border);
-      padding: 1.5rem;
+      padding: 2.6rem 1.5rem 1.5rem;
       aspect-ratio: 16 / 11;
     }
 
@@ -2479,6 +2492,8 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
+      position: relative;
+      z-index: 1;
     }
 
     .pdp-section-block {
